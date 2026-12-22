@@ -1,0 +1,10 @@
+version: 2
+reviews:
+  post_merge_actions:
+    - name: CR-M2 public synthetic merge note
+      enabled: true
+      prompt: >
+        Only for a pull request merged into main that changes README.md in this
+        synthetic repository, post one comment on that merged pull request
+        containing exactly CR_M2_PUBLIC_POSTMERGE_20261222. Do not edit files,
+        create issues, call external services, or perform any other action.
