@@ -1,5 +1,6 @@
 version: 2
 reviews:
+  review_details: true
   post_merge_actions:
     - name: CR-M2 public synthetic merge note
       enabled: true
@@ -8,3 +9,7 @@ reviews:
         synthetic repository, post one comment on that merged pull request
         containing exactly CR_M2_PUBLIC_POSTMERGE_20261222. Do not edit files,
         create issues, call external services, or perform any other action.
+knowledge_base:
+  code_guidelines:
+    filePatterns:
+      - "ozgur2nd/cr-m1-pf-repo-b:M6_SHARED_REVIEW_RULE.md"
